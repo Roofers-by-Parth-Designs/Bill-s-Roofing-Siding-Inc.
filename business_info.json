@@ -1,20 +1,20 @@
 {
-  "businessName": "Business Name",
+  "businessName": "Bill's Roofing & Siding Inc.",
   "establishedYear": "2011",
   "phone": {
-    "formatted": "(000) 000-0000",
-    "raw": "0000000000"
+    "formatted": "(260) 622-0178",
+    "raw": "2606220178"
   },
   "location": {
-    "cityState": "City, ST"
+    "cityState": "Bluffton, IN"
   },
   "recentWorkCities": [
-    "City 1",
-    "City 2",
-    "City 3"
+    "Bluffton",
+    "Ossian",
+    "Markle"
   ],
   "reviewCities": [
-    "City 1",
-    "City 2"
+    "Bluffton",
+    "Ossian"
   ]
 }
